@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income & Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Income & Expense Tracker</h1>
+        <p>Manage your daily money easily!</p>
+
+        <!-- Summary -->
+        <div class="summary">
+            <div class="card">
+                <h3>Total Income</h3>
+                <h2 id="income">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <h2 id="expense">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Available Balance</h3>
+                <h2 id="balance">₹0</h2>
+            </div>
+        </div>
+
+        <!-- Transaction Form -->
+        <div class="form-container">
+            <h2>Add Transaction</h2>
+
+            <form id="transactionForm">
+
+                <input type="text" id="description"
+                    placeholder="Enter description" required>
+
+                <input type="number" id="amount"
+                    placeholder="Enter amount" min="0.01" step="0.01" required>
+
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Salary</option>
+                    <option>Food</option>
+                    <option>Travel</option>
+                    <option>Education</option>
+                    <option>Shopping</option>
+                    <option>Other</option>
+                </select>
+
+                <input type="date" id="date" required>
+
+                <button type="submit">Add Transaction</button>
+            </form>
+        </div>
+
+        <!-- Transaction List -->
+        <div class="transactions">
+            <h2>Recent Transactions</h2>
+
+            <div id="transactionList">
+                <p>No transactions yet.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
